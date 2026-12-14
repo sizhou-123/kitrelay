@@ -1,0 +1,13 @@
+{
+  "base": "http://127.0.0.1:4170",
+  "browser": "159.0.4402.55",
+  "time": "2026-12-14T06:33:20.681Z",
+  "results": [
+    "Sample request parsed and shown for review",
+    "T08 · reference runtime stops cycle and thirteenth call",
+    "T08/T13 · refused wrong network and ignored peer router override",
+    "T14 · offline desk marked unknown, other two desks available",
+    "T14 · unavailable model stops booking",
+    "Ambiguous spend and USB-C ask for clarification"
+  ]
+}

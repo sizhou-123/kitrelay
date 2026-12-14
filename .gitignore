@@ -1,0 +1,15 @@
+.cache/
+.local/
+.reference/
+node_modules/
+node-compile-cache/
+dist/
+*.log
+*.pem
+*.key
+.env*
+*.sqlite*
+*.gguf
+*.pfx
+agent.md
+项目方案.md

@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "strict": true, "module":"ESNext", "moduleResolution":"Bundler", "target":"ES2023",
+    "jsx":"react-jsx","noEmit":true,"allowImportingTsExtensions":true,"skipLibCheck":true,
+    "lib":["ES2023","DOM","DOM.Iterable"]
+  },
+  "include":["src/**/*.ts","src/**/*.tsx"]
+}

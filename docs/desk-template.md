@@ -1,0 +1,12 @@
+# Integrate a KitRelay desk
+
+The existing Library Media implementation is a working template. Start with an existing desk and replace its inventory before adding another origin.
+
+1. In [catalog.ts](../packages/kitrelay-constraint-kit/catalog.ts), retain the site key and ID prefix. Change the desk name, location, catalog and pickup minutes. Provide an integer price in fen, one-unit stock, version, connector directions and an accurate loan window. Use a fresh demo session for a new fixture. Existing modified sessions retain the earlier snapshot.
+2. [protocol.ts](../src/protocol.ts) builds the manifest, data-only network and link map. The network name must exactly match the suffix of the hub link. The hub lists the desk origin and the desk bridge grants reads solely to the hub origin. Keep network definitions free of executable code, credentials and local paths.
+3. [site-actions.ts](../src/site-actions.ts) publishes the read action with a JSON input schema. The result must return the original correlation ID, session, desk and quoted rows. Reject incomplete fields at the hub. Do not derive an inventory record from a model response.
+4. The desk [window](../src/desk.tsx) shows a review, posts a versioned request to its own origin and checks its receipt. Preserve [atomic updates](../src/inventory.ts), idempotent request IDs, the exact sender and opener checks, and per-desk authorization. Public deployment will require independent capability issuance and storage arrangements.
+5. Validate with a new session, a denial and a stale quote. Test T15 changes PC-AD-01 to ¥19 and expects the ¥95 dock kit. No shortage or special-case ranking code is needed.
+6. A fourth desk requires a new key, a distinct prefix, a schedule, an icon, another listener and changes to fixed port and call limits. A different travel graph or new connector family requires new rules. Independent third-party integration is still pending.
+
+For independent hosting, keep a single HTTPS origin per desk. Serve the JSON, links, network definitions and runtime files with the expected content types. Allow unauthenticated cross-origin reads of the public definitions. Keep mutation endpoints same-origin and bind them to an approved session. Repeat the denial and privacy tests against actual production URLs.

@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-14T06:30:42.405Z",
+  "sessionIsolation": [
+    0,
+    1
+  ],
+  "stale": 409,
+  "missingCapability": 409,
+  "concurrent": [
+    200,
+    200,
+    409
+  ],
+  "receiptCount": 1,
+  "replay": "same receipt",
+  "units": [
+    0,
+    1,
+    0
+  ]
+}

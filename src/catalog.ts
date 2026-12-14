@@ -1,0 +1,1 @@
+export * from "../packages/kitrelay-constraint-kit/catalog.ts"

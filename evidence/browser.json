@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-14T06:24:36.691Z",
+  "base": "https://127.0.0.1:8440",
+  "browser": "148.0.7778.96",
+  "results": [
+    "Kit ¥90",
+    "Kit ¥90",
+    "Kit ¥95",
+    "Kit ¥95",
+    "Kit ¥93",
+    "Kit ¥95",
+    "Kit ¥93",
+    "Kit ¥95",
+    "Cancellation and partial recovery verified",
+    "Two verified receipts · no retry · private note stayed local",
+    "Kit ¥95",
+    "Mobile · Photo Club denied · no contact"
+  ],
+  "errors": [],
+  "requests": 830,
+  "reservations": 2
+}

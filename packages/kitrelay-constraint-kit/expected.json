@@ -1,0 +1,148 @@
+{
+  "time": "2026-12-14T06:15:18.242Z",
+  "node": "v24.13.0",
+  "record": [
+    {
+      "id": "T01",
+      "scenario": "¥100 standard screening",
+      "expected": [
+        "LIB-PJ-01/SU-SP-01/PC-AD-01",
+        9000,
+        3,
+        "3.5 mm",
+        "USB-C"
+      ],
+      "actual": [
+        "LIB-PJ-01/SU-SP-01/PC-AD-01",
+        9000,
+        3,
+        "3.5 mm",
+        "USB-C"
+      ]
+    },
+    {
+      "id": "T02",
+      "scenario": "Short loan, incompatible video, weak image and audio jack",
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T03",
+      "scenario": "Walk-in loan",
+      "expected": [
+        [
+          9500,
+          2,
+          "1.025"
+        ],
+        [
+          10000,
+          1,
+          "4.050"
+        ]
+      ],
+      "actual": [
+        [
+          9500,
+          2,
+          "1.025"
+        ],
+        [
+          10000,
+          1,
+          "4.050"
+        ]
+      ]
+    },
+    {
+      "id": "T04",
+      "scenario": "Discount and sorting",
+      "expected": [
+        [
+          [
+            9500,
+            2,
+            "1.025"
+          ],
+          [
+            9300,
+            1,
+            "4.015"
+          ]
+        ],
+        9300
+      ],
+      "actual": [
+        [
+          [
+            9500,
+            2,
+            "1.025"
+          ],
+          [
+            9300,
+            1,
+            "4.015"
+          ]
+        ],
+        9300
+      ]
+    },
+    {
+      "id": "T05",
+      "scenario": "Budget 94, 95 and 100",
+      "expected": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          0,
+          100
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "T06",
+      "scenario": "Lock, unlock and remove USB-C",
+      "expected": [
+        0,
+        9300,
+        0
+      ],
+      "actual": [
+        0,
+        9300,
+        0
+      ]
+    }
+  ]
+}

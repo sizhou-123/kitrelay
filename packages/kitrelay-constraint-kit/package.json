@@ -1,0 +1,11 @@
+{
+  "name":"kitrelay-constraint-kit",
+  "version":"0.2.0",
+  "description":"Verify campus equipment kits, explain exclusions and minimize changes after a stock loss.",
+  "private":true,
+  "type":"module",
+  "license":"UNLICENSED",
+  "exports":{".":"./solver.ts","./catalog":"./catalog.ts"},
+  "engines":{"node":">=24"},
+  "scripts":{"test":"node --test demo.test.mjs"}
+}

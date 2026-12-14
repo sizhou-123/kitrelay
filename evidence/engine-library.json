@@ -1,0 +1,140 @@
+[
+  {
+    "browser": "148.0.7778.96",
+    "time": "2026-12-14T06:15:47.057Z",
+    "duration": 1205,
+    "modelCalls": 2,
+    "tokens": 223,
+    "trace": [
+      "kit_concierge",
+      "cross_site_scout",
+      "library_media",
+      "library_media.read_inventory",
+      "compatibility_budget_auditor",
+      "verify_kit_constraints"
+    ],
+    "ids": [
+      "LIB-PJ-01",
+      "LIB-PJ-02"
+    ],
+    "hints": [
+      "Library Media · LIB-PJ-01 Classroom projector · 5 m HDMI included · 50 seats"
+    ],
+    "requests": [
+      "https://127.0.0.1:8440/",
+      "https://127.0.0.1:8440/styles.css",
+      "https://127.0.0.1:8440/app.js",
+      "https://127.0.0.1:8440/api/new",
+      "https://127.0.0.1:8440/agent-manifest.json",
+      "https://127.0.0.1:8440/kitrelay_hub.network.json",
+      "https://127.0.0.1:8440/links.json",
+      "https://127.0.0.1:8440/site-actions.js",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/library_media.network.json",
+      "https://127.0.0.1:8441/links.json",
+      "https://127.0.0.1:8441/action-bridge.html",
+      "https://127.0.0.1:8441/styles.css",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/site-actions.js",
+      "https://127.0.0.1:8441/action-bridge.html",
+      "https://127.0.0.1:8441/styles.css",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/site-actions.js",
+      "https://127.0.0.1:8441/api/quote",
+      "https://127.0.0.1:8440/inference/chat/completions",
+      "https://127.0.0.1:8440/inference/chat/completions"
+    ]
+  },
+  {
+    "browser": "148.0.7778.96",
+    "time": "2026-12-14T06:15:48.145Z",
+    "duration": 811,
+    "modelCalls": 2,
+    "tokens": 223,
+    "trace": [
+      "kit_concierge",
+      "cross_site_scout",
+      "library_media",
+      "library_media.read_inventory",
+      "compatibility_budget_auditor",
+      "verify_kit_constraints"
+    ],
+    "ids": [
+      "LIB-PJ-01",
+      "LIB-PJ-02"
+    ],
+    "hints": [
+      "Library Media · LIB-PJ-01 Classroom projector · 5 m HDMI included · 50 seats"
+    ],
+    "requests": [
+      "https://127.0.0.1:8440/",
+      "https://127.0.0.1:8440/styles.css",
+      "https://127.0.0.1:8440/app.js",
+      "https://127.0.0.1:8440/api/new",
+      "https://127.0.0.1:8440/agent-manifest.json",
+      "https://127.0.0.1:8440/kitrelay_hub.network.json",
+      "https://127.0.0.1:8440/links.json",
+      "https://127.0.0.1:8440/site-actions.js",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/library_media.network.json",
+      "https://127.0.0.1:8441/links.json",
+      "https://127.0.0.1:8441/action-bridge.html",
+      "https://127.0.0.1:8441/styles.css",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/site-actions.js",
+      "https://127.0.0.1:8441/action-bridge.html",
+      "https://127.0.0.1:8441/styles.css",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/site-actions.js",
+      "https://127.0.0.1:8441/api/quote",
+      "https://127.0.0.1:8440/inference/chat/completions",
+      "https://127.0.0.1:8440/inference/chat/completions"
+    ]
+  },
+  {
+    "browser": "148.0.7778.96",
+    "time": "2026-12-14T06:15:49.156Z",
+    "duration": 765,
+    "modelCalls": 2,
+    "tokens": 223,
+    "trace": [
+      "kit_concierge",
+      "cross_site_scout",
+      "library_media",
+      "library_media.read_inventory",
+      "compatibility_budget_auditor",
+      "verify_kit_constraints"
+    ],
+    "ids": [
+      "LIB-PJ-01",
+      "LIB-PJ-02"
+    ],
+    "hints": [
+      "Library Media · LIB-PJ-01 Classroom projector · 5 m HDMI included · 50 seats"
+    ],
+    "requests": [
+      "https://127.0.0.1:8440/",
+      "https://127.0.0.1:8440/styles.css",
+      "https://127.0.0.1:8440/app.js",
+      "https://127.0.0.1:8440/api/new",
+      "https://127.0.0.1:8440/agent-manifest.json",
+      "https://127.0.0.1:8440/kitrelay_hub.network.json",
+      "https://127.0.0.1:8440/links.json",
+      "https://127.0.0.1:8440/site-actions.js",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/library_media.network.json",
+      "https://127.0.0.1:8441/links.json",
+      "https://127.0.0.1:8441/action-bridge.html",
+      "https://127.0.0.1:8441/styles.css",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/site-actions.js",
+      "https://127.0.0.1:8441/action-bridge.html",
+      "https://127.0.0.1:8441/styles.css",
+      "https://127.0.0.1:8441/agent-manifest.json",
+      "https://127.0.0.1:8441/site-actions.js",
+      "https://127.0.0.1:8441/api/quote",
+      "https://127.0.0.1:8440/inference/chat/completions",
+      "https://127.0.0.1:8440/inference/chat/completions"
+    ]
+  }
+]
